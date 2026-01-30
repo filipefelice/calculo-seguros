@@ -1,0 +1,15 @@
+H:\Projetos\calculo-seguro\calculo-seguros\src\CalculoSeguros.Application\obj\Debug\net8.0\CalculoSeguros.Application.csproj.AssemblyReference.cache
+H:\Projetos\calculo-seguro\calculo-seguros\src\CalculoSeguros.Application\obj\Debug\net8.0\CalculoSeguros.Application.GeneratedMSBuildEditorConfig.editorconfig
+H:\Projetos\calculo-seguro\calculo-seguros\src\CalculoSeguros.Application\obj\Debug\net8.0\CalculoSeguros.Application.AssemblyInfoInputs.cache
+H:\Projetos\calculo-seguro\calculo-seguros\src\CalculoSeguros.Application\obj\Debug\net8.0\CalculoSeguros.Application.AssemblyInfo.cs
+H:\Projetos\calculo-seguro\calculo-seguros\src\CalculoSeguros.Application\obj\Debug\net8.0\CalculoSeguros.Application.csproj.CoreCompileInputs.cache
+H:\Projetos\calculo-seguro\calculo-seguros\src\CalculoSeguros.Application\bin\Debug\net8.0\CalculoSeguros.Application.deps.json
+H:\Projetos\calculo-seguro\calculo-seguros\src\CalculoSeguros.Application\bin\Debug\net8.0\CalculoSeguros.Application.dll
+H:\Projetos\calculo-seguro\calculo-seguros\src\CalculoSeguros.Application\bin\Debug\net8.0\CalculoSeguros.Application.pdb
+H:\Projetos\calculo-seguro\calculo-seguros\src\CalculoSeguros.Application\bin\Debug\net8.0\CalculoSeguros.Domain.dll
+H:\Projetos\calculo-seguro\calculo-seguros\src\CalculoSeguros.Application\bin\Debug\net8.0\CalculoSeguros.Domain.pdb
+H:\Projetos\calculo-seguro\calculo-seguros\src\CalculoSeguros.Application\obj\Debug\net8.0\CalculoS.D76D0845.Up2Date
+H:\Projetos\calculo-seguro\calculo-seguros\src\CalculoSeguros.Application\obj\Debug\net8.0\CalculoSeguros.Application.dll
+H:\Projetos\calculo-seguro\calculo-seguros\src\CalculoSeguros.Application\obj\Debug\net8.0\refint\CalculoSeguros.Application.dll
+H:\Projetos\calculo-seguro\calculo-seguros\src\CalculoSeguros.Application\obj\Debug\net8.0\CalculoSeguros.Application.pdb
+H:\Projetos\calculo-seguro\calculo-seguros\src\CalculoSeguros.Application\obj\Debug\net8.0\ref\CalculoSeguros.Application.dll

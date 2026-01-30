@@ -1,0 +1,6 @@
+@CalculoSeguros.WebApi_HostAddress = http://localhost:5149
+
+GET {{CalculoSeguros.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

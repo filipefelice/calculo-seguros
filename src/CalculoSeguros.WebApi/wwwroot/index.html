@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relatório - Médias Aritméticas dos Seguros</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; background: #f5f5f5; }
+    h1 { color: #1a1a2e; font-size: 1.5rem; margin-bottom: 1rem; }
+    .card { background: #fff; border-radius: 8px; padding: 1.5rem; margin: 1rem 0; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+    .card dl { display: grid; grid-template-columns: auto 1fr; gap: 0.5rem 2rem; margin: 0; }
+    .card dt { font-weight: 600; color: #495057; }
+    .card dd { margin: 0; }
+    .empty { color: #6c757d; }
+    .erro { color: #dc3545; }
+    button { background: #0d6efd; color: white; border: none; padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; margin-top: 0.5rem; }
+    button:hover { background: #0b5ed7; }
+  </style>
+</head>
+<body>
+  <h1>Relatório – Médias Aritméticas dos Seguros</h1>
+  <div id="conteudo">
+    <p class="empty">Carregando...</p>
+  </div>
+  <button type="button" id="atualizar">Atualizar</button>
+
+  <script>
+    var conteudo = document.getElementById('conteudo');
+    var atualizar = document.getElementById('atualizar');
+
+    function formatarMoeda(v) {
+      return typeof v === 'number' ? 'R$ ' + v.toFixed(2).replace('.', ',') : '-';
+    }
+
+    function formatarPercentual(v) {
+      return typeof v === 'number' ? (v * 100).toFixed(2).replace('.', ',') + ' %' : '-';
+    }
+
+    function renderizar(relatorio) {
+      if (!relatorio || relatorio.totalSeguros === 0) {
+        conteudo.innerHTML = '<p class="empty">Nenhum seguro cadastrado.</p>';
+        return;
+      }
+      conteudo.innerHTML = '<div class="card"><dl>' +
+        '<dt>Total de seguros</dt><dd>' + relatorio.totalSeguros + '</dd>' +
+        '<dt>Média valor do veículo</dt><dd>' + formatarMoeda(relatorio.mediaValorVeiculo) + '</dd>' +
+        '<dt>Média taxa de risco</dt><dd>' + formatarPercentual(relatorio.mediaTaxaRisco) + '</dd>' +
+        '<dt>Média prêmio de risco</dt><dd>' + formatarMoeda(relatorio.mediaPremioRisco) + '</dd>' +
+        '<dt>Média prêmio puro</dt><dd>' + formatarMoeda(relatorio.mediaPremioPuro) + '</dd>' +
+        '<dt>Média prêmio comercial</dt><dd>' + formatarMoeda(relatorio.mediaPremioComercial) + '</dd>' +
+        '<dt>Média valor do seguro</dt><dd>' + formatarMoeda(relatorio.mediaValorSeguro) + '</dd>' +
+        '</dl></div>';
+    }
+
+    function carregar() {
+      fetch('/api/seguros/relatorio/medias')
+        .then(function(r) { if (!r.ok) throw new Error(r.statusText); return r.json(); })
+        .then(renderizar)
+        .catch(function() { conteudo.innerHTML = '<p class="erro">Erro ao carregar o relatório.</p>'; });
+    }
+
+    atualizar.addEventListener('click', carregar);
+    carregar();
+  </script>
+</body>
+</html>
